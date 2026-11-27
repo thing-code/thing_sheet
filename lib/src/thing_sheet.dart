@@ -19,12 +19,14 @@ class ThingSheet {
     bool showDragHandle = true,
     bool isDismissable = true,
     bool useRootNavigator = true,
+    EdgeInsets? margin,
   }) => ThingPopUp.show(
     context,
     isDismissable: isDismissable,
     showDragHandle: showDragHandle,
     useRootNavigator: useRootNavigator,
     builder: builder,
+    margin: margin,
   );
 
   /// Shows a full-width bottom sheet with scrollable content.

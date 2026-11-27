@@ -1,3 +1,6 @@
+## 1.0.3
+* Add `margin` parameter to `ThingSheet.showPopUp` to allow for customizable margins.
+
 ## 1.0.2
 * Remove `SafeArea` padding from `ThingSheet` to allow for more flexible layout options.
 
