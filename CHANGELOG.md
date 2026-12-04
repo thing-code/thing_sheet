@@ -1,3 +1,6 @@
+## 1.0.4
+* Add `useSafeArea` parameter to `ThingSheet.showSheet` to allow for optional safe area padding.
+
 ## 1.0.3
 * Add `margin` parameter to `ThingSheet.showPopUp` to allow for customizable margins.
 
