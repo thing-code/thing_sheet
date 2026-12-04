@@ -16,7 +16,7 @@ class ThingSheet {
   static Future<T?> showPopUp<T>({
     required BuildContext context,
     required WidgetBuilder builder,
-    bool showDragHandle = true,
+    bool showDragHandle = false,
     bool isDismissable = true,
     bool useRootNavigator = true,
     EdgeInsets? margin,
@@ -40,6 +40,7 @@ class ThingSheet {
     bool showDragHandle = false,
     bool useNestedNavigation = false,
     bool enableDrag = true,
+    bool useSafeArea = false,
     double? topGap,
   }) => cupertino.showCupertinoSheet(
     context: context,
@@ -49,7 +50,10 @@ class ThingSheet {
       final Color backgroundColor = Theme.of(context).colorScheme.surface;
       return Material(
         color: backgroundColor,
-        child: builder(context, scrollController),
+        child: SafeArea(
+          bottom: useSafeArea,
+          child: builder(context, scrollController),
+        ),
       );
     },
     topGap: topGap,

@@ -58,10 +58,11 @@ class ThingPopUp extends StatelessWidget {
     final Color backgroundColor = Theme.of(context).colorScheme.surface;
 
     return Padding(
-      padding: margin ?? .fromLTRB(24, top, 24, bottom > 24 ? 24 : bottom),
+      padding:
+          margin ?? .only(bottom: bottom + 20, right: 20, left: 20, top: top),
       child: ConstrainedBox(
         constraints: BoxConstraints(
-          maxWidth: 640,
+          maxWidth: 540,
           maxHeight: screen.height - top,
         ),
         child: Material(
